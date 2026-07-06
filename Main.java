@@ -34,10 +34,38 @@ void main() {
         for(int j = 0; j<m; j++){
             if(matriz[i][j]==numero){
                 System.out.println("posição "+i+","+j);
-                System.out.println("direita:"+matriz[i][j+1]);
-                System.out.println("esquerda:"+matriz[i][j-1]);
-                System.out.println("cima:"+matriz[i-1][j]);
-                System.out.println("baixo:"+matriz[i+1][j]);
+
+                if(j+1>=m){
+                    System.out.println("posição na direita inválida");
+                }
+                else{
+                    System.out.println("direita:"+matriz[i][j+1]);
+                }
+
+
+                if(j-1<0){
+                    System.out.println("posição na esquerda inválida");
+                }
+                else{
+                    System.out.println("esquerda:"+matriz[i][j-1]);
+                }
+
+
+                if(i-1<0){
+                    System.out.println("posição em cima invávida");
+                }
+                else{
+                    System.out.println("cima:"+matriz[i-1][j]);
+                }
+
+
+                if(i+1>=n){
+                    System.out.println("posição embaixo inválida");
+                }
+                else{
+                    System.out.println("baixo:"+matriz[i+1][j]);
+                }
+
 
             }
 
